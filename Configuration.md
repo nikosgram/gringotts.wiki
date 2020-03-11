@@ -52,7 +52,7 @@ Denominations have the following format:
        - (optional: more denominations)
        - ...
        
-* `material` can be an item id, a name from the [material list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), or an item type parsable by Vault (see [Vault Items code](https://github.com/MilkBowl/VaultAPI/blob/master/src/main/java/net/milkbowl/vault/item/Items.java)), if Vault is installed.
+* `material` can be an item id, a name from the [material list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
 * `damage` is the modifier value or subtypoe for an item type. For example, all the dyes have the same item type, but different damage values.
 * `displayname` is a modified item name. Only items with this exact name, including colors, will count as the specified denomination. **This does *not* automatically rename all items of this type, you need to use a separate item renaming plugin for this.** It will, however, create currency items based on these settings.
 * `lore` is a list of custom lore lines that have to be present for an item to be counted as currency. Like `displayname`, it will only work if added by a third party plugin
