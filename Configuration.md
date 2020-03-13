@@ -3,7 +3,7 @@ Configuration
 -------------
 As usual with Bukkit plugins, the configuration is in the config.yml in the plugin's directory. A config.yml with the default settings is is created after starting and stopping the server with the plugin for the first time.
 
-Please refer to the [default config.yml](https://github.com/nikosgram/Gringotts/blob/master/config.yml) for a complete example.
+Please refer to the [default config.yml](https://github.com/nikosgram/Gringotts/blob/master/src/main/resources/config.yml) for a complete example.
 
 **Note: Gringotts will currently not work correctly with Towny if you set the `economy.closed_economy` in the Towny configuration.**
 
